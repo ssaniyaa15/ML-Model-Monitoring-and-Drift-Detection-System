@@ -1,0 +1,36 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python caching & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Scikit-learn models & serialized outputs
+models/*.joblib
+models/*.pkl
+models/*.pickle
+
+# Logging & Run History
+logs/
+*.log
+
+# Data files (large CSVs downloaded dynamically)
+data/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE configurations
+.vscode/
+.idea/
+.project
+.pydevproject
+
+# Testing caches
+.pytest_cache/
+.coverage
+htmlcov/
